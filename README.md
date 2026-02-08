@@ -1,5 +1,5 @@
 
-# SeriesGCN: Capturing High-Order Covariance with Message Passing
+# GLIDE: Capturing High-Order Covariance with Message Passing
 
 
 
@@ -9,8 +9,8 @@
 
 ### 1. Installation
 ```bash
-conda create -n seriesgcn python=3.9
-conda activate seriesgcn
+conda create -n glide python=3.9
+conda activate glide
 pip install -r requirements.txt
 ````
 
@@ -70,7 +70,7 @@ python train_eval.py --data data/SOLAR --device cuda:0 \
 ### 4. Ablation Study
 
 ```bash
-EPOCHS=10 WANDB_MODE=disabled WANDB_PROJECT=SeriesGCN \
+EPOCHS=10 WANDB_MODE=disabled WANDB_PROJECT=GLIDE \
 RESULTS_CSV=./results_EXCHANGE.csv \
 DATA_LIST="data/EXCHANGE" \
 BATCH_LIST="64 128 256" \
